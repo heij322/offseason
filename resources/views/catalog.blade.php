@@ -55,7 +55,7 @@
                             <button type="submit" class="btn btn-primary w-100">В корзину</button>
                         </form>
                         
-                        <a href="{{ route('cart', $a->id_products) }}" class="btn btn-outline-dark w-100">Подробнее</a>
+                        <a href="{{ route('product.show', $a->id_products) }}" class="btn btn-outline-dark w-100">Подробнее</a>
                     </div>
                 </div>
             </div>

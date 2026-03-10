@@ -42,3 +42,6 @@ Route::post('/profile/password', [App\Http\Controllers\WebController::class, 'up
 Route::get('/checkout', [App\Http\Controllers\WebController::class, 'checkout'])->name('checkout')->middleware('auth');
 Route::post('/checkout', [App\Http\Controllers\WebController::class, 'placeOrder'])->name('checkout.place')->middleware('auth');
 Route::get('/orders', [App\Http\Controllers\WebController::class, 'myOrders'])->name('orders')->middleware('auth');
+
+Route::get('/product/{id}', [App\Http\Controllers\WebController::class, 'product'])->name('product.show');
+Route::post('/cart/add/{id}', [App\Http\Controllers\WebController::class, 'addToCart'])->name('cart.add');

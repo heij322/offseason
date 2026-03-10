@@ -12,7 +12,6 @@
     @endif
 
     <div class="row g-4">
-        <!-- Левая колонка - Информация о пользователе -->
         <div class="col-md-4">
             <div class="card mb-4">
                 <div class="card-body text-center p-4">
@@ -41,7 +40,6 @@
             </div>
         </div>
 
-        <!-- Правая колонка - Формы -->
         <div class="col-md-8">
             <div class="card mb-4">
                 <div class="card-body p-4">

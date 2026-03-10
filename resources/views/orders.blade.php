@@ -37,6 +37,7 @@
                         <thead>
                             <tr>
                                 <th>Товар</th>
+                                <th>Размер</th>
                                 <th>Кол-во</th>
                                 <th>Цена</th>
                                 <th>Сумма</th>
@@ -46,6 +47,13 @@
                             @foreach($order->items as $item)
                                 <tr>
                                     <td>{{ $item->product_name }}</td>
+                                    <td>
+                                        @if($item->size)
+                                            <span class="badge bg-secondary">{{ $item->size }}</span>
+                                        @else
+                                            <span class="text-muted">—</span>
+                                        @endif
+                                    </td>
                                     <td>{{ $item->quantity }}</td>
                                     <td>{{ number_format($item->price, 0, ',', ' ') }} ₽</td>
                                     <td>{{ number_format($item->price * $item->quantity, 0, ',', ' ') }} ₽</td>
@@ -54,11 +62,11 @@
                         </tbody>
                         <tfoot>
                             <tr>
-                                <th colspan="3" class="text-end">Итого:</th>
+                                <th colspan="4" class="text-end">Итого:</th>
                                 <th>{{ number_format($order->total_amount, 0, ',', ' ') }} ₽</th>
                             </tr>
                         </tfoot>
-                    </table>
+                </table>
                 </div>
             </div>
         @endforeach

@@ -304,12 +304,10 @@ body {
     min-height: 100vh;
 }
 
-/* Основной контент растягивается */
 main {
     flex: 1 0 auto;
 }
 
-/* Футер всегда внизу */
 footer {
     margin-top: auto;
     background: linear-gradient(135deg, var(--black) 0%, var(--dark-gray) 100%);

@@ -8,7 +8,6 @@
     @endif
 
     <div class="row g-4">
-        <!-- Форма данных -->
         <div class="col-md-7">
             <div class="card">
                 <div class="card-body p-4">
@@ -37,7 +36,6 @@
             </div>
         </div>
 
-        <!-- Состав заказа -->
         <div class="col-md-5">
             <div class="card">
                 <div class="card-body p-4">

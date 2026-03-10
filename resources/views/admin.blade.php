@@ -7,7 +7,6 @@
         <div class="alert alert-success">{{ session('success') }}</div>
     @endif
 
-    <!-- Добавление товара -->
     <div class="card mb-4">
         <div class="card-body">
             <h5 class="card-title mb-3">Добавить товар</h5>
@@ -38,7 +37,6 @@
         </div>
     </div>
 
-    <!-- Товары -->
     <div class="card mb-4">
         <div class="card-body">
             <h5 class="card-title mb-3">Все товары</h5>
@@ -66,7 +64,6 @@
         </div>
     </div>
 
-    <!-- Категории -->
     <div class="row">
         <div class="col-md-6 mb-4">
             <div class="card">
@@ -105,7 +102,6 @@
         </div>
     </div>
 
-    <!-- Список категорий -->
     <div class="card">
         <div class="card-body">
             <h6 class="card-title mb-3">Категории</h6>
